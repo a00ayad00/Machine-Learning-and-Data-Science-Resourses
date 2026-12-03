@@ -123,6 +123,7 @@ https://huggingface.co/
 <br>https://github.com/AlexsJones/llmfit
 <br>https://github.com/Andyyyy64/whichllm
 <br>https://modelvram.com/
+<br>https://nocthost.com/tools/llm-memory-calculator
 
 
 ### Model Training:
