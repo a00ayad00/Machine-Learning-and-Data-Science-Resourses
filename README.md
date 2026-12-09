@@ -167,6 +167,7 @@ https://huggingface.co/
 [Interview Warmup](https://grow.google/certificates/interview-warmup/)
 <br> [Pramp](https://www.pramp.com/#/)
 ### A Repo guide for Machine Learning Technical Interviews in FAANG Companies >> [Machine-Learning-Interviews](https://github.com/alirezadir/Machine-Learning-Interviews/blob/main/README.md?fbclid=IwAR2iEspGAMB_4NBE59ADjwWs3S0mnIG-vzRhIBZl7ZzmJdEjiD89oshB4DI)
+### A Repo guide for Machine Learning, LLM, and Agent System Design Interviews >> [grokking-ai-system-design](https://github.com/design-gurus/grokking-ai-system-design)
 # Job Search
 [trabajo](https://eg.trabajo.org/)
 <br>[Arabic Countries](https://sarii3.com/%D9%88%D8%B8%D8%A7%D8%A6%D9%81)
