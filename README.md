@@ -163,6 +163,7 @@ https://huggingface.co/
 <br>[Resume Worded](https://resumeworded.com/)
 <br>[ResumeAI](https://withresumeai.com/) — free ATS checker + State of ATS 2026
 <br>[JobEmerge](https://www.jobemerge.work/) — AI career copilot with a job-fit test, 19-language resume translation, and a Markdown resume editor.
+<br>[JobBlynt](https://jobblynt.com/jobblynt/ats-resume-check/) — free resume test that names up to three things to fix first
 # Practice live interviews with peers
 [Interview Warmup](https://grow.google/certificates/interview-warmup/)
 <br> [Pramp](https://www.pramp.com/#/)
